@@ -1,1 +1,1 @@
-Welcome to the Darkbot wiki!
+## [External Plugins](https://github.com/darkdeathoriginal/Darkbot/wiki/Plugins)
